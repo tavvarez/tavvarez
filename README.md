@@ -1,45 +1,59 @@
+# Gabriel Tavares
 
-### Olá, me chamo Gabriel Tavares! ✋
+**Software Engineer | Backend Engineer**
 
-[![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabrieltavarezs/)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/ghnjja)
-[![Twitch](https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white)](https://www.twitch.tv/ghziktv)
+Based in Joinville, Brazil.
 
-#
-<table>
-  <tr>
-    <td>
-      <img
-        align="left"
-        src="https://github-stats-extended.vercel.app/api?username=tavvarez&theme=dark&hide_border=false&include_all_commits=true"
-        alt="Estatísticas do GitHub"
-      />
-    </td>
-</table>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/gabrieltavarezs/)
 
-#
+## About
 
-<table>
-<td>
-    <br />
-      <img
-        align="left"
-        src="https://streak-stats.demolab.com/?user=tavvarez&theme=dark&hide_border=false"
-        alt="Sequência de contribuições"
-      />
-    </td>
-  </tr>
-</table>
+Software Engineer focused on backend development, system integrations,
+cloud infrastructure, and applied artificial intelligence.
 
-#
+Experienced in building, deploying, and maintaining production applications,
+from business requirements and architecture design to implementation
+and operational support.
 
-## Stacks:
-<table>
-    <td>
-      <img
-        align="left"
-        src="https://github-readme-stats.vercel.app/api/top-langs/?username=tavvarez&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact"
-        alt="Stacks"
-      />
-    </td>
-</table>
+My background in project leadership and business operations complements
+my technical expertise, allowing me to build software aligned with
+real business needs.
+
+## Technical Stack
+
+| Domain | Technologies |
+| :--- | :--- |
+| Backend | Python, FastAPI, Node.js, NestJS, Ruby on Rails |
+| Languages | Python, TypeScript, JavaScript, SQL |
+| Databases | PostgreSQL, Redis, Oracle, pgvector |
+| Cloud & DevOps | AWS, Docker, Git, CI/CD |
+| Integrations | REST APIs, WebSockets, Webhooks, n8n |
+| Applied AI | LLMs, RAG, Embeddings, ChromaDB |
+| Data Processing | Pandas, NumPy, ETL |
+
+## Engineering Focus
+
+- Backend development and REST API design
+- Software architecture and system integrations
+- Database design and data processing pipelines
+- Cloud infrastructure and application deployment
+- Process automation and event-driven integrations
+- LLM-powered applications and retrieval-augmented generation
+
+## Selected Projects
+
+### [FreteX](https://github.com/tavvarez/fretex)
+
+Logistics data processing and freight performance analytics using
+simulated datasets, SQL queries, ETL pipelines, and predictive models.
+
+**Stack:** Python, SQL, Azure SQL, Pandas, Scikit-learn.
+
+## Education
+
+- Systems Analysis and Development — FIAP
+- Bachelor of Laws — UniSociesc
+
+## Contact
+
+- [LinkedIn](https://www.linkedin.com/in/gabrieltavarezs/)
